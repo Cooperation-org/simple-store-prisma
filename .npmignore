@@ -1,0 +1,9 @@
+src/
+test/
+*.config.ts
+tsconfig.json
+.gitignore
+.eslintrc.*
+.prettierrc.*
+coverage/
+*.tsbuildinfo
